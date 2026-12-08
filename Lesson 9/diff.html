@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            font-family: Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .cont{
+            width: 900px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            background-color: rgb(1, 66, 66);
+            color:white;
+            padding: 50px;
+        }
+
+        .box{
+            display: flex;
+            flex-direction: row;
+        }
+
+        .items{
+            display: flex;
+            flex-direction: row;
+            
+        }
+
+        img{
+            display: block;
+            width: 70px;
+            height: 70px;
+        }
+
+        .item{
+            display: flex;
+            flex-direction: column;
+            margin-left: 50px;
+            justify-content: center;
+        }
+
+        .bread{
+            font-size: 16px;
+            margin-bottom: 10px;
+            color: rgb(161, 158, 158);
+        }
+
+        .name{
+            font-size: 40px;
+            font-weight: bold;  
+            margin-bottom: 20px;
+        }
+
+        .title{
+            color: rgb(161, 158, 158);
+        }
+
+        .logo{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        @media screen and (max-width: 600px) {
+            .cont{
+                width: 600px;
+                padding: 20px;
+            }
+
+           .bread{
+                font-size: 18px;
+            }
+
+            .name{
+                font-size: 28px;
+            }
+
+           .items{
+                flex-wrap: wrap;  
+            }
+            
+            .item{
+                width: 130px;
+                margin-top: 20px;
+            }
+
+            .item4{
+                order: -11;
+            }
+        
+        }
+
+       
+    </style>
+</head>
+<body>
+    <div class="cont">
+        <div class="bread">HOME / Articles</div>
+        <div class="name">The Difference Between<br/> Responsive and<br/> Adaptive Design</div>
+        <div class="box">
+            <div class="logo"><img src="account.png" alt="Logo"></div>
+            <div class="items">
+                <div class="item item1">
+                    <div class="title">Item 1</div>
+                    <div class="value">Value 1</div>
+                </div>
+                <div class="item item2">
+                    <div class="title">Item 2</div>
+                    <div class="value">Value 2</div>
+                </div>
+                <div class="item item3">
+                    <div class="title">Item 3</div>
+                    <div class="value">Value 3</div>
+                </div>
+                <div class="item item4">
+                    <div class="title">Item 4</div>
+                    <div class="value">Value 4</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

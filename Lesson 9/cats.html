@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            font-family: Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .cont{
+            width: 900px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .item{
+            margin-bottom: 10px;
+            padding-left: 20px;
+            width: 60%;
+        }
+
+        img{
+            display: block;
+            width: 300px;
+
+        }
+
+        p{
+            text-align: justify;
+        }
+
+        .item4{
+            /* order: -1; */
+            position: absolute;
+            left: 65%;
+        }
+
+        .item2{
+           /* order: -1; */
+        }
+        .item1{
+           /* order: -1; */
+        }
+
+        @media screen and (max-width: 800px){
+            .cont{
+                width: 100%;
+            }
+
+            .item{
+                width: 100%;
+            }
+            .item1{
+                order: -1;
+            }
+            .item4{
+                display: flex;
+                flex-direction: row;
+                position: relative;
+                left: 0;
+                order: -1;
+            }
+
+        }
+
+        @media screen and (max-width: 600px){
+            .item4{
+                flex-direction: column;
+            }
+        }
+       
+        </style>
+</head>
+<body>
+    <div class="cont">
+        <div class="item item1">
+            <p>1 Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis sunt non sapiente quaerat aliquid tenetur incidunt, expedita et reiciendis cum iure quae eaque minus doloribus ipsa blanditiis voluptas fugiat sequi sit tempore totam rerum. Adipisci consequuntur labore quidem perferendis eum mollitia, porro rem, ipsum numquam tempora velit. Tempore, dolores voluptatibus.</p>
+        </div>
+        <div class="item item2">
+            <p>2 Lorem ipsum dolor sit amet consectetur adipisicing elit. Et aut ullam veritatis quae dolore id quam. Minima blanditiis ipsa reprehenderit rerum ipsam molestias suscipit ullam quia aspernatur voluptatem similique fugit delectus, placeat repellendus explicabo? Quae dignissimos beatae officia accusamus minus?</p>
+        </div>
+        <div class="item item3">
+            <p>3 Lorem ipsum dolor sit, amet consectetur adipisicing elit. Totam ab non in iusto eveniet hic reiciendis cupiditate ipsam magnam, vitae amet perferendis qui quaerat nihil, ad quod. Corporis nam non, culpa earum adipisci voluptatibus dolores aliquam ipsam voluptate blanditiis velit molestias omnis. Placeat doloremque illum obcaecati necessitatibus modi voluptate vel, quibusdam, odit veniam, praesentium dolores rem natus sit quo aperiam.</p>
+        </div>
+        <div class="item item4">
+            <img src="cat1.jpg" alt="Cat 1"/>
+            <img src="cat2.jpg" alt="Cat 1"/>
+        </div>
+    </div>
+</body>
+</html>
