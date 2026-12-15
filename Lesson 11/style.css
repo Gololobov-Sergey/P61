@@ -1,0 +1,84 @@
+.cont{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            width: 800px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .user1, .user2{
+            margin: 10px;
+        }
+
+        .user1{
+            display: flex;
+            flex-direction: row;
+        }
+
+        .user2{
+            display: flex;
+            flex-direction: row-reverse;
+        }
+
+        .user2 > .user{
+            display: flex;
+            flex-direction: row-reverse;
+        }
+
+        .user{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            /* align-content: center; */
+            flex-basis: 200px;
+        }
+
+        .name_wrap{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .user1 > .message{
+            background-color: rgb(255, 182, 193);
+            border-radius: 15px 15px 15px 0;
+            padding: 10px;
+            flex-basis: 400px;
+        }
+
+        .user2 > .message{
+            background-color: rgb(173, 216, 230);
+            border-radius: 15px 15px 0 15px;
+            padding: 10px;
+            flex-basis: 400px;
+        }
+
+        .void{
+            width: 200px;
+        }
+
+        .name{
+            display: flex;
+
+        }
+
+        .ago{
+            display: flex;
+            font-size: 0.8em;
+            color:gray;
+            margin-left: auto;
+        }
+
+        .user2 .ago{
+            margin-left: 0px;
+        }
+
+        img{
+            display: flex;
+        }
+        
+        .avatar{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
